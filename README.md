@@ -38,5 +38,5 @@
 
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: [www.linkedin.com/in/gourabroy8981]
+- 💼 LinkedIn: https://www.linkedin.com/in/gourab-roy-76b706372
 - 🌐 Portfolio: https://gourabroy.online/
