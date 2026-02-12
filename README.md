@@ -1,16 +1,42 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Gourab Roy</h1>
+<h3 align="center">Java Full Stack Developer | Building Scalable Web Applications</h3>
 
-<!--
-**gourabroy8981-droid/gourabroy8981-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Java Full Stack Developer
+- 🌱 Currently improving my skills in Java,Spring Boot, MySQL & Modern Web Technologies
+- 🎯 Focused on building responsive and scalable applications
+- 📫 Reach me through my portfolio
+
+---
+
+## 🌐 Portfolio
+
+👉 **https://gourabroy.online/**
+
+---
+
+## 🛠 Tech Stack
+
+- ☕ Java
+- 🌱 Spring Boot
+- 🗄 MySQL
+- 🌐 HTML
+- 🎨 CSS
+- ⚡ JavaScript
+- 🔧 Git & GitHub
+
+---
+
+## 📊 GitHub Stats
+
+![Gourab's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+
+---
+
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: [www.linkedin.com/in/gourabroy8981]
+- 🌐 Portfolio: https://gourabroy.online/
